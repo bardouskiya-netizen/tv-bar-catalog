@@ -1,1 +1,387 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="famelack-engyXyNmhJZ4yj" group-title="Беларусь",Belarus-1
+https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-sZmkKrrkQZCHvn" group-title="Беларусь",Belarus-4 Gomel
+https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-esaPDq84VF68oV" group-title="Беларусь",Perviy Informationniy
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-tZZIrq25t0jwoj" group-title="Беларусь",Radio Mir
+https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-iVRQOIdUpv5uQH" group-title="Беларусь",STV
+https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-qXDjb50le3QgvB" group-title="Беларусь",Vitebsk
+https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-E2Tr0ZxksfVENx" group-title="Россия",3ABN Russia
+https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-DnX6s8UUlBogeL" group-title="Россия",86
+https://sitv.ru/hls/s86.m3u8
+#EXTINF:-1 tvg-id="famelack-5Piezdkcn8rLT9" group-title="Россия",360° News
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+#EXTINF:-1 tvg-id="famelack-hCnlUCWzC85Pyo" group-title="Россия",AIST TV
+https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-3VqJp1fO3TYTIw" group-title="Россия",Angel TV Russian
+https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-JCWWRhLukw4B80" group-title="Россия",ANTENNA 70s Movies
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="famelack-7fJUS6VRz3HlH8" group-title="Россия",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="famelack-ENIKSTZN9Rp7Os" group-title="Россия",ANTENNA 2000s Movies
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="famelack-WP3JMyA7RgJzen" group-title="Россия",ANTENNA Action Comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="famelack-NZzO7pM7TJWjLj" group-title="Россия",ANTENNA Adventure
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="famelack-O41z4mVnrQmfy7" group-title="Россия",ANTENNA Amoral
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="famelack-4EL7zKruOijPCY" group-title="Россия",ANTENNA Anime
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="famelack-WOTCp5yMgwOufN" group-title="Россия",ANTENNA Cartoons
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-id="famelack-G38ioDNTlnToXe" group-title="Россия",ANTENNA China & Hong Kong
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="famelack-qvzDCrpSEZBNUl" group-title="Россия",ANTENNA Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="famelack-YCu2DyVwBBpJQO" group-title="Россия",ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="famelack-T1JFNOxgbrHpqt" group-title="Россия",ANTENNA Detective
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="famelack-Cdiatr9xPYRLW1" group-title="Россия",ANTENNA Disaster Movies
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="famelack-jLJX0O7mEZRkmZ" group-title="Россия",ANTENNA Epics & Legends
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="famelack-yKog8jNeD9j1rL" group-title="Россия",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="famelack-slVQwVHZGSzlEO" group-title="Россия",ANTENNA Fantasy
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="famelack-aqvsMnXO4nywzz" group-title="Россия",ANTENNA German Cinema
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="famelack-Wg7rIFHoQVp57p" group-title="Россия",ANTENNA History Movies
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="famelack-s3fsD7uP1YD76Q" group-title="Россия",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="famelack-m902HhVZvVmzwk" group-title="Россия",ANTENNA Horror
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="famelack-BzgEG1UO3m9MzI" group-title="Россия",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="famelack-sKEvOLLbWPWNpb" group-title="Россия",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="famelack-T76t7Uyj8zzgCE" group-title="Россия",ANTENNA Korean Cinema
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="famelack-Sc7uj3ZGQrB1cf" group-title="Россия",ANTENNA Mafia & Gangsters
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="famelack-FdVkf69Cfn55w2" group-title="Россия",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="famelack-YIKEX5J6WB8JsQ" group-title="Россия",ANTENNA Monsters & Zombies
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="famelack-GxuDhlzmQ47gaq" group-title="Россия",ANTENNA New Releases
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="famelack-cILfpZUbE7DMBK" group-title="Россия",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="famelack-PI10Wo2rcKuzPR" group-title="Россия",ANTENNA War
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="famelack-M4mxn2atI0qw1O" group-title="Россия",ANTENNA Westerns
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="famelack-Dp26BhBSy3QLvt" group-title="Россия",Arkhyz 24
+https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-bPkQFXDttqF3vk" group-title="Россия",Arktika 24
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-pylCnIUgUIOSQ7" group-title="Россия",Astrahan 24
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-VEwkzfegp92NSy" group-title="Россия",Astrahan.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-m5FdV3wlSDvaZN" group-title="Россия",Astrahan.Ru TV
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-uBOkiKsDccFwKO" group-title="Россия",Bashkortostan 24
+https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-ge7j4UGzAwsFva" group-title="Россия",Belgorod 24
+https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
+#EXTINF:-1 tvg-id="famelack-XSlKJ9xyYgIwpX" group-title="Россия",BST
+https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-KbWB9VVRnnT7UN" group-title="Россия",Channel 8
+https://tshift-1.telecoma.tv/8channel/index.m3u8
+#EXTINF:-1 tvg-id="famelack-jXS8I8IchjQyqy" group-title="Россия",Channel 8 Novosibirsk
+https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-BcWD8hMDkGztFC" group-title="Россия",Channel One Europa
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
+#EXTINF:-1 tvg-id="famelack-qOPKbSdUtm3BNM" group-title="Россия",Dagestan
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-TzIN60aLMDMQAJ" group-title="Россия",Dom kino
+https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 tvg-id="famelack-xupLUhlUhMmQst" group-title="Россия",Duma TV
+https://dumatv.iptv2022.com/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-D64rjLP065KQ1v" group-title="Россия",Enisey
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-u5P0i3DILaL9r3" group-title="Россия",Eurasia
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 tvg-id="famelack-2GBAL7fVQGalJ1" group-title="Россия",Euronews Russian
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 tvg-id="famelack-4vOFCDijqZFXmc" group-title="Россия",Eurosport 1 Russia
+https://s7.iptv-24.net/1439/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-zHRzx1BQHIMJEZ" group-title="Россия",Eurosport 2 Russia
+https://s7.iptv-24.net/1452/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-fAUqob7LIqewI8" group-title="Россия",Fon Music
+https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-ZKHqGALOOVmCc6" group-title="Россия",FON TV
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-rNEpxMUPGPpYkB" group-title="Россия",Groznyj
+https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
+#EXTINF:-1 tvg-id="famelack-mhdcDiXTatKlEo" group-title="Россия",Hope Channel Russia
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-GUp0mv9qudQwRw" group-title="Россия",Horoshee Kino
+https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-QyASYgL5e57Tu7" group-title="Россия",Huzur TV
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-etbkA5a5Tjztc5" group-title="Россия",Ingushetia
+https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-mWdzDOK4EAxBOl" group-title="Россия",Istoki
+https://istoki.tv/live/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-NnC1GZ5G6E4byn" group-title="Россия",Izvestia
+https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-0OJdQZBzc95Tqr" group-title="Россия",Kavkaz 24
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-iKn0q7ADMYwqbP" group-title="Россия",Kino TV
+https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 tvg-id="famelack-IqPuEydCaElOV2" group-title="Россия",Klukva TV
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-f9wps5E9UYwNAb" group-title="Россия",Kongress TV
+https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
+#EXTINF:-1 tvg-id="famelack-0fhHaRwDLyHBDP" group-title="Россия",Krik-TV
+https://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-hJ1WjFjWrTiHfY" group-title="Россия",Kulinar TV
+https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
+#EXTINF:-1 tvg-id="famelack-1aAIRengbKXkrk" group-title="Россия",Kuraj-TV
+https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-IPkLjLkp2JBRTC" group-title="Россия",Leomax 24
+https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-VuVzz3cHZwcEIp" group-title="Россия",Magnat
+https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+#EXTINF:-1 tvg-id="famelack-gFFIKEqF73szNM" group-title="Россия",Maidan
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-erxOsx3g2a8Kk4" group-title="Россия",Millet
+https://live1.1tvcrimea.ru/milletlive.m3u8
+#EXTINF:-1 tvg-id="famelack-J45VohwHQxzbcT" group-title="Россия",Ministerstvo idey
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-P3LDP54vU2oJPU" group-title="Россия",Moskva 24
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 tvg-id="famelack-1UyRpSwD3INbAX" group-title="Россия",Moskva. Doveriye
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-OHO6qCMuT5qMFT" group-title="Россия",Moy mir
+https://moymir.ru/hls/onair.m3u8
+#EXTINF:-1 tvg-id="famelack-CD6tJOVgDMcaFw" group-title="Россия",Muz Soyuz
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-y7lSiRfLjJWgvc" group-title="Россия",Muzhskoy
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-yWqRPjIHcgYftM" group-title="Россия",Nano
+https://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1 tvg-id="famelack-7So41AwRHhgiOh" group-title="Россия",Nasha Tema
+https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-nWF8Imk61O9FuP" group-title="Россия",Nauka
+https://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 tvg-id="famelack-0K6Sg1G2bk6cyj" group-title="Россия",Nika TV
+https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-y0xVte051Kr4xO" group-title="Россия",Nizhniy Novgorod 24
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-nqorl9gKU461MK" group-title="Россия",NST
+https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-id="famelack-uxnzXetk0UmPe4" group-title="Россия",NTM
+https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-ZKYBGybJlsgcz0" group-title="Россия",NTS
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-dEANspwI90Hs8o" group-title="Россия",NTV Mir
+https://streaming.thestream.cyou/live/213.m3u8
+#EXTINF:-1 tvg-id="famelack-Fjtpd5BvjmY1Dr" group-title="Россия",NVK Sakha
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Dey2lxno90kK7c" group-title="Россия",OSN
+https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-qr9xvBDjARPSP8" group-title="Россия",Otkritiy mir. Zdorove
+https://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 tvg-id="famelack-CdPsbXmKIYhFzA" group-title="Россия",OTV-Prim
+https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-kDIn5P06JUE8QJ" group-title="Россия",Perviy Krymskiy
+https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1 tvg-id="famelack-kCBrKLRK8wKXax" group-title="Россия",Pobeda
+https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 tvg-id="famelack-h6xlBNAG4NibAI" group-title="Россия",Pro Business
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-baWp5QhTh81ABF" group-title="Россия",Prodvizhenie
+https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-2Fzund01OrMQR9" group-title="Россия",Radio Rossii
+https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
+#EXTINF:-1 tvg-id="famelack-uuPEZrmKbOVuZJ" group-title="Россия",Radost Moya
+https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-CEAdR8bknBDUPA" group-title="Россия",RBK-TV
+https://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="famelack-73U70IdSqhsawL" group-title="Россия",Red Line
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 tvg-id="famelack-34A7Mvo7IKnKfr" group-title="Россия",RT Balkan
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-0mulGVhtSW9kDC" group-title="Россия",RT Documentary Russian
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Ja7yqNZoYSPH50" group-title="Россия",Russia-1 +1
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:-1 tvg-id="famelack-16vkhM9HRv5quo" group-title="Россия",Russia-1 +2
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 tvg-id="famelack-jqu72mCDb5rRwZ" group-title="Россия",Russia-1 +3
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 tvg-id="famelack-VIpQhpIIufju2t" group-title="Россия",Russia-1 +4
+https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-6MvJYtTWgVAC4l" group-title="Россия",Russia-1 +5
+https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-oDQiiYKl12j3H0" group-title="Россия",Russia-1 +6
+https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-4FuqOUjkFFlW9t" group-title="Россия",Russia-1 +7
+https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-K5RqjR1iVuv9gU" group-title="Россия",Russia-1 +8
+https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-fFlDI4uWoDre1f" group-title="Россия",Russia-1 +9
+https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-8EfGIvqAjVy1kO" group-title="Россия",Russia-K +2
+https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-5hNO7LE4eKlazu" group-title="Россия",Russia-K +4
+https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-8mu9CSmgxMfxh1" group-title="Россия",Russia-K +7
+https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-txZM6XCGS8gAEh" group-title="Россия",Russkiy roman
+https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-id="famelack-Yglik68ssWvklf" group-title="Россия",S1
+https://sitv.ru/hls/stv.m3u8
+#EXTINF:-1 tvg-id="famelack-0iCtP4Yw0JqFxI" group-title="Россия",Salyam
+https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-jDmD5bAQTT9Nmw" group-title="Россия",Samara 24
+https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-8Hde8aJv6IJm4i" group-title="Россия",Samara-GIS
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="famelack-hQgDaeyJfdzNfx" group-title="Россия",Sankt-Peterburg
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
+#EXTINF:-1 tvg-id="famelack-vOtrXXsk5F3fig" group-title="Россия",Sever
+https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-smZ8zWafuMXzbV" group-title="Россия",Shopping Live
+https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-OU8aCzJR3XgtbJ" group-title="Россия",Simferopol 24
+https://simf.1tvcrimea.ru/simferopol24.m3u8
+#EXTINF:-1 tvg-id="famelack-JIPUpjryYJZoMO" group-title="Россия",Smile TV
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-rzeNGQqOs9ouwZ" group-title="Россия",Smotrim 100% Detskoe
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-orDXxZRC4vUyeM" group-title="Россия",Smotrim 100% Fakty
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-P6c62FIGYBpOCz" group-title="Россия",Smotrim 100% Gorkogo
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-yaRDKweFFKMGgV" group-title="Россия",Smotrim 100% k 1
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 tvg-id="famelack-6UMqfCWAL6fJyw" group-title="Россия",Smotrim 100% Klassika
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-AEW5rUSukyBObX" group-title="Россия",Smotrim 100% Lyubov
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="famelack-xskSlYuVIwl8pa" group-title="Россия",Smotrim 100% Muzhskoe
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-xmXphKZ88u1bWW" group-title="Россия",Smotrim 100% Prazdnik
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-6LPOsj4meN6QE4" group-title="Россия",Smotrim 100% Serial
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-id="famelack-TvZoRyqMQXK4zU" group-title="Россия",Smotrim 100% Talk-show
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:-1 tvg-id="famelack-XsDojCA8SLZ0wU" group-title="Россия",Smotrim Chestnyy Detektiv
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-gG2sCG4QdpdTl7" group-title="Россия",Soyuz
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-SlVG4fjzQNKF0Y" group-title="Россия",Sportivnyy
+https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-id="famelack-bGtZkBQX1pajI4" group-title="Россия",Star Cinema
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-HNOf8nkgiaINaY" group-title="Россия",Star Family
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-4fSWekqVzO4BQS" group-title="Россия",Strana FM
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-VvHs0le0kh5DyD" group-title="Россия",Surgut 24
+https://sitv.ru/vgtrk/stv.m3u8
+#EXTINF:-1 tvg-id="famelack-nb5MYVmBj2KvUf" group-title="Россия",Svoyo TV
+https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-ozRj7AWKTero4N" group-title="Россия",TeleDom
+https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 tvg-id="famelack-IjfaeT61g4IFJ9" group-title="Россия",Telekanal Krasnodar
+https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-4LYbtSIziaVivG" group-title="Россия",Telplus
+https://streaming.astrakhan.ru/telplushd/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-71Pdcutjm0Hj5T" group-title="Россия",The Explorers
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 tvg-id="famelack-6yBLRoSzypIDNJ" group-title="Россия",TNV-Planet
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Ds3HryXQoDHbVI" group-title="Россия",TNV-Tatarstan
+https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+#EXTINF:-1 tvg-id="famelack-qNo5nKmdri2pF3" group-title="Россия",Tolk
+https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-rOQGdTPomjbnWK" group-title="Россия",Tooku
+https://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-0hiQdgKd6nMh6h" group-title="Россия",TV BRICS Russian
+https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-kdCila39s1AU8k" group-title="Россия",TVK
+https://air.tvk6.ru/tvk24/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-HLEoRKBCS06HUI" group-title="Россия",Ugra-TV
+https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-3OOeiozk8ilduN" group-title="Россия",Univer TV
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-Q27dRR6RQ05HWA" group-title="Россия",Ural 24
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-Tk0mG4VFLQVdIQ" group-title="Россия",Vesti FM
+https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 tvg-id="famelack-kWfaJQgh0HQrfv" group-title="Россия",Vitrina TV
+https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-K5EAZFvuWObb4f" group-title="Россия",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-CX3tgybrTddfmZ" group-title="Россия",Volga
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-hWsWhIPRN4ygFz" group-title="Россия",Volgograd 24
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-hpYinYTd4zpJZX" group-title="Россия",Volleyball
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-UduqqsC4bcIebm" group-title="Россия",Yuvelirochka
+https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-j0RqOgL18RE99W" group-title="Россия",Zapad 24
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-VXgZWR9GlvTCmv" group-title="Россия",Zvezda Plus
+https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-JsbwFfNdUCfjhv" group-title="Россия",Кино 1 International
+https://autopilot.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 tvg-id="famelack-UptrzheOmTQwWu" group-title="Россия",Музыка 1 International
+https://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1 tvg-id="famelack-UCMJJw8ybEUxDH" group-title="Россия",Музыка Кино International
+https://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:-1 tvg-id="famelack-MebfmIDc5IgnOG" group-title="Россия",Первый канал Европа
+https://streaming.thestream.cyou/live/210.m3u8
+#EXTINF:-1 tvg-id="famelack-sOV1WdQKBXWeXT" group-title="Россия",Сибирь 24 (Красноярск)
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-TrUNBgDVktZHv3" group-title="Россия",Сибирь 24 (Новосибирск)
+https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
+#EXTINF:-1 tvg-id="famelack-YO7uueGEtYfmAk" group-title="Украина",Dacha
+https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-0r210a3FA40XwI" group-title="Украина",FilmUADrama
+https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-QgJCPkx1daMycI" group-title="Украина",FREEDOM
+https://dash2.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-6s6gtsiN1GEpMO" group-title="Украина",Rada TV
+https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-8U4fmHOblgoXqY" group-title="Украина",RAZ 3 International
+https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-CvHwESTij7IhtA" group-title="Казахстан",Jibek Joly
+https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-3AVsF9F3MmLx0i" group-title="Казахстан",KTK
+https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-5b8XYlH65LRz6N" group-title="Казахстан",MTRK
+https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-UQ2tnaYuDB5seW" group-title="Казахстан",Rika TV
+https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-TomqBXbWstBWEq" group-title="Казахстан",Silk Way
+https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+#EXTINF:-1 tvg-id="famelack-HKWXuzT38k7GF2" group-title="Казахстан",TDK 42
+https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-dv33pDR0XXPjjo" group-title="Казахстан",Ulytau
+https://ulytau.tv/hls/master.m3u8
+#EXTINF:-1 tvg-id="famelack-NW2NDOSjnsrvyd" group-title="Молдова",Hit FM
+https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-zWAnWgBppci4KB" group-title="Молдова",Moldova 1
+https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
+#EXTINF:-1 tvg-id="famelack-JI8jIu049ZR6mo" group-title="Молдова",Moldova 2
+https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
+#EXTINF:-1 tvg-id="famelack-TK5W6L7Pmay0Mg" group-title="Грузия",Apsua TV
+https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
