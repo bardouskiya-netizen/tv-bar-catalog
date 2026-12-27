@@ -1,10 +1,9 @@
 {
-  "available": false,
-  "versionCode": 0,
-  "versionName": "",
-  "url": "",
-  "size": 0,
-  "sha256": "",
-  "changelog": "",
-  "minSdk": 23
+  "versionCode": 10,
+  "versionName": "0.4.6",
+  "minSdk": 23,
+  "url": "https://github.com/bardouskiya-netizen/tv-bar-catalog/releases/download/v0.4.6/TV-BAR-0.4.6.apk",
+  "size": 7241110,
+  "sha256": "13ddb87bf9c46e0fcaab9b654d9ac3f1d151043ab719dc681ed539fe8c788e99",
+  "changelog": "TV-BAR · обновлён встроенный плейлист"
 }
