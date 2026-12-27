@@ -9,6 +9,8 @@ https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 #EXTINF:-1 tvg-id="334" tvg-name="Москва 24" tvg-logo="https://epg.one/img/334.png" group-title="Новости",Москва 24
 https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
+#EXTINF:-1 tvg-id="743" tvg-name="РБК" tvg-logo="https://epg.one/img/743.png" group-title="Новости",РБК
+https://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="740" tvg-name="Карусель" tvg-logo="https://epg.one/img/740.png" group-title="Детские",Карусель
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 group-title="Детские",Смотрим 100% Детское
@@ -55,6 +57,8 @@ https://sitv.ru/hls/s86.m3u8
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 tvg-id="famelack-hCnlUCWzC85Pyo" group-title="Россия",AIST TV
 https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-3VqJp1fO3TYTIw" group-title="Россия",Angel TV Russian
+https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-JCWWRhLukw4B80" group-title="Россия",ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-id="famelack-7fJUS6VRz3HlH8" group-title="Россия",ANTENNA 80s Movies
@@ -143,6 +147,8 @@ https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 https://streaming.thestream.cyou/live/44.m3u8
 #EXTINF:-1 tvg-id="famelack-D64rjLP065KQ1v" group-title="Россия",Enisey
 https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-u5P0i3DILaL9r3" group-title="Россия",Eurasia
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
 #EXTINF:-1 tvg-id="famelack-2GBAL7fVQGalJ1" group-title="Россия",Euronews Russian
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-id="famelack-4vOFCDijqZFXmc" group-title="Россия",Eurosport 1 Russia
@@ -179,6 +185,8 @@ https://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-id="famelack-1aAIRengbKXkrk" group-title="Россия",Kuraj-TV
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-IPkLjLkp2JBRTC" group-title="Россия",Leomax 24
+https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-VuVzz3cHZwcEIp" group-title="Россия",Magnat
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 #EXTINF:-1 tvg-id="famelack-gFFIKEqF73szNM" group-title="Россия",Maidan
@@ -295,6 +303,8 @@ https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-gG2sCG4QdpdTl7" group-title="Россия",Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-SlVG4fjzQNKF0Y" group-title="Россия",Sportivnyy
+https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="famelack-bGtZkBQX1pajI4" group-title="Россия",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-HNOf8nkgiaINaY" group-title="Россия",Star Family
