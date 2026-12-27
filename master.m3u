@@ -101,8 +101,6 @@ https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
 https://tshift-1.telecoma.tv/8channel/index.m3u8
 #EXTINF:-1 tvg-id="famelack-jXS8I8IchjQyqy" group-title="Россия",Channel 8 Novosibirsk
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-BcWD8hMDkGztFC" group-title="Россия",Channel One Europa
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 tvg-id="famelack-qOPKbSdUtm3BNM" group-title="Россия",Dagestan
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-TzIN60aLMDMQAJ" group-title="Россия",Dom kino
@@ -133,8 +131,6 @@ https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-etbkA5a5Tjztc5" group-title="Россия",Ingushetia
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-mWdzDOK4EAxBOl" group-title="Россия",Istoki
-https://istoki.tv/live/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-NnC1GZ5G6E4byn" group-title="Россия",Izvestia
 https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-0OJdQZBzc95Tqr" group-title="Россия",Kavkaz 24
@@ -161,10 +157,6 @@ https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 tvg-id="famelack-J45VohwHQxzbcT" group-title="Россия",Ministerstvo idey
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-P3LDP54vU2oJPU" group-title="Россия",Moskva 24
-https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:-1 tvg-id="famelack-1UyRpSwD3INbAX" group-title="Россия",Moskva. Doveriye
-https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 tvg-id="famelack-OHO6qCMuT5qMFT" group-title="Россия",Moy mir
 https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 tvg-id="famelack-CD6tJOVgDMcaFw" group-title="Россия",Muz Soyuz
@@ -205,12 +197,8 @@ https://streaming.thestream.cyou/live/43.m3u8
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-baWp5QhTh81ABF" group-title="Россия",Prodvizhenie
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
-#EXTINF:-1 tvg-id="famelack-2Fzund01OrMQR9" group-title="Россия",Radio Rossii
-https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
 #EXTINF:-1 tvg-id="famelack-uuPEZrmKbOVuZJ" group-title="Россия",Radost Moya
 https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
-#EXTINF:-1 tvg-id="famelack-CEAdR8bknBDUPA" group-title="Россия",RBK-TV
-https://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="famelack-73U70IdSqhsawL" group-title="Россия",Red Line
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="famelack-34A7Mvo7IKnKfr" group-title="Россия",RT Balkan
@@ -265,8 +253,6 @@ https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/play
 https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
 #EXTINF:-1 tvg-id="famelack-orDXxZRC4vUyeM" group-title="Россия",Smotrim 100% Fakty
 https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
-#EXTINF:-1 tvg-id="famelack-P6c62FIGYBpOCz" group-title="Россия",Smotrim 100% Gorkogo
-https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="famelack-yaRDKweFFKMGgV" group-title="Россия",Smotrim 100% k 1
 https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
 #EXTINF:-1 tvg-id="famelack-6UMqfCWAL6fJyw" group-title="Россия",Smotrim 100% Klassika
@@ -277,10 +263,6 @@ https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
 https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
 #EXTINF:-1 tvg-id="famelack-xmXphKZ88u1bWW" group-title="Россия",Smotrim 100% Prazdnik
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
-#EXTINF:-1 tvg-id="famelack-6LPOsj4meN6QE4" group-title="Россия",Smotrim 100% Serial
-https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-id="famelack-TvZoRyqMQXK4zU" group-title="Россия",Smotrim 100% Talk-show
-https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 #EXTINF:-1 tvg-id="famelack-XsDojCA8SLZ0wU" group-title="Россия",Smotrim Chestnyy Detektiv
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-gG2sCG4QdpdTl7" group-title="Россия",Soyuz
@@ -323,8 +305,6 @@ https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-Q27dRR6RQ05HWA" group-title="Россия",Ural 24
 https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
-#EXTINF:-1 tvg-id="famelack-Tk0mG4VFLQVdIQ" group-title="Россия",Vesti FM
-https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 tvg-id="famelack-kWfaJQgh0HQrfv" group-title="Россия",Vitrina TV
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-K5EAZFvuWObb4f" group-title="Россия",VIVA Russia
@@ -383,5 +363,3 @@ https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
 #EXTINF:-1 tvg-id="famelack-JI8jIu049ZR6mo" group-title="Молдова",Moldova 2
 https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
-#EXTINF:-1 tvg-id="famelack-TK5W6L7Pmay0Mg" group-title="Грузия",Apsua TV
-https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
