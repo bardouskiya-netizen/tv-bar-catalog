@@ -379,6 +379,8 @@ https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-5b8XYlH65LRz6N" group-title="Казахстан",MTRK
 https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
+#EXTINF:-1 tvg-id="famelack-UQ2tnaYuDB5seW" group-title="Казахстан",Rika TV
+https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="famelack-TomqBXbWstBWEq" group-title="Казахстан",Silk Way
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
 #EXTINF:-1 tvg-id="famelack-dv33pDR0XXPjjo" group-title="Казахстан",Ulytau
