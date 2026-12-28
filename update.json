@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "0.4.6",
+  "versionCode": 14,
+  "versionName": "0.4.10",
   "minSdk": 23,
-  "url": "https://github.com/bardouskiya-netizen/tv-bar-catalog/releases/download/v0.4.6/TV-BAR-0.4.6.apk",
-  "size": 7241110,
-  "sha256": "13ddb87bf9c46e0fcaab9b654d9ac3f1d151043ab719dc681ed539fe8c788e99",
-  "changelog": "TV-BAR · обновлён встроенный плейлист"
+  "url": "https://github.com/bardouskiya-netizen/tv-bar-catalog/releases/download/v0.4.10/TV-BAR-0.4.10.apk",
+  "size": 8662422,
+  "sha256": "dcdfae92eecd7bca1d3d51740c9e3f825f3365220a8118527f1c4b378c96ae97",
+  "changelog": "TV-BAR · обновлён встроенный плейлист, 206 каналов в шести категориях"
 }
