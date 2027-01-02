@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "0.4.14",
+  "versionCode": 19,
+  "versionName": "0.4.15",
   "minSdk": 23,
-  "url": "https://github.com/bardouskiya-netizen/tv-bar-catalog/releases/download/v0.4.14/TV-BAR-0.4.14.apk",
-  "size": 12244404,
-  "sha256": "1513aacb665ece8b6e79ebc4a8921abbe3d8148b672c40c1de987a6d91b7680d",
-  "changelog": "TV-BAR · Полноэкранное видео без рамки, режимы изображения и импорт M3U/M3U8 с выбором HTTP для своих источников"
+  "url": "https://github.com/bardouskiya-netizen/tv-bar-catalog/releases/download/v0.4.15/TV-BAR-0.4.15.apk",
+  "size": 12248500,
+  "sha256": "7e67fa8893d0c2f73ee480a547367112a45ad68f87de94648b5be327cd135327",
+  "changelog": "Уведомления об обновлениях, импорт и сортировка плейлистов, программа передач и управление превью"
 }
